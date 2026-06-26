@@ -1,0 +1,15 @@
+# секреты и личное — НЕ коммитим
+config.py
+*.session
+*.session-journal
+
+# выгрузки
+chats.csv
+leads.csv
+leads.md
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
